@@ -13,7 +13,7 @@ date: '2026-01-01'
 superuser: false
 
 # Role/position
-role: FYP Student (Jan '26)
+role: Undergraduate Alumnus; FYP Student (Jan '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: I am an FYP student studying automatic scientific research and scientific knowledge representation.
+bio: Former FYP student studying automatic scientific research and scientific knowledge representation.
 
 interests:
   - LLM-based Agent Systems
@@ -58,8 +58,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate Students
+  - Undergraduate / Intern Alumni
 #  - Researchers
 ---
 
-Lu Haomeng is an FYP student joined our group in 2024.
+Lu Haomeng joined WING as an FYP student in 2024.

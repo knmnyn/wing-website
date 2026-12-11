@@ -13,7 +13,7 @@ date: '2026-01-01'
 superuser: false
 
 # Role/position
-role: UROP Student (Jan '26)
+role: Undergraduate Alumnus; UROP Student (Jan '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: "http://www.comp.nus.edu.sg"
 
 # Short bio (displayed in user profile at end of posts)
-bio: UROP Student
+bio: Former UROP Student
 
 interests:
   - LLM Interpretability
@@ -57,8 +57,8 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Undergraduate Students
+  - Undergraduate / Intern Alumni
 #  - Researchers
 ---
 
-Kai Zhe is an undergraduate student in Computer Science doing a UROP research project under the supervision of Prof. Min-Yen Kan and PhD student Yisong Miao. His research focuses on tracing the internal mechanisms of how LMs understand natural language.
+Kai Zhe worked on a UROP research project under the supervision of Prof. Min-Yen Kan and PhD student Yisong Miao. His research focused on tracing the internal mechanisms of how LMs understand natural language.

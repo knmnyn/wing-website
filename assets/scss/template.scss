@@ -8,6 +8,40 @@
   justify-content: center;
 }
 
+.wing-recruitment-notice {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #1976d2;
+  border-radius: 6px;
+  background-color: #e3f2fd;
+  color: #172c3e;
+
+  a {
+    color: #07569f;
+    text-decoration: underline;
+  }
+
+  a:hover,
+  a:focus {
+    color: #064579;
+  }
+}
+
+.dark .wing-recruitment-notice {
+  border-color: #75b9ed;
+  background-color: #16334a;
+  color: #edf6fc;
+
+  a {
+    color: #a9d9ff;
+  }
+
+  a:hover,
+  a:focus {
+    color: #d8edff;
+  }
+}
+
 $wing-image-radius: .65rem;
 
 .wing-home-news .img-hover-zoom {

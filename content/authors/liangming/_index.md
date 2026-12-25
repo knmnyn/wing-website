@@ -13,7 +13,7 @@ date: '2022-04-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Apr '22). Thesis: Towards Generating Deep Questions from Text."
+role: "Doctoral Alumnus (Apr '22). Thesis: Towards Generating Deep Questions from Text.<BR/> <font color=red><strong>Research Achievement Award (RAA, '20); Dean's Graduate Research Excellence Award (DGA, '20)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

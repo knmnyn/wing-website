@@ -13,7 +13,7 @@ date: '2010-01-01'
 superuser: false
 
 # Role/position
-role: "FYP Alumnus (Summer '10)<BR/> Project: Firefox DiCE translator"
+role: "FYP Alumnus (Summer '10)<BR/> Project: Firefox DiCE translator<BR/> <font color=red><strong>VIP Awardee</strong></font>"
 
 # Organizations/Affiliations
 organizations:

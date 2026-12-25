@@ -14,7 +14,7 @@ date: '2026-11-01'
 superuser: false
 
 # Role/position
-role: "Postdoctoral Research Fellow (Nov '26); IPP Doctoral Alumna (Nov '26). Thesis: Towards Expert-Level Financial Narration with Large Language Models."
+role: "Postdoctoral Research Fellow (Nov '26); IPP Doctoral Alumna (Nov '26). Thesis: Towards Expert-Level Financial Narration with Large Language Models.<BR/> <font color=red><strong>Research Achievement Award (RAA, '25)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

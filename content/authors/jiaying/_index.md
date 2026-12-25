@@ -13,7 +13,7 @@ date: '2024-07-01'
 superuser: false
 
 # Role/position
-role: Postdoctoral Research Fellow (Jul '24–'26)
+role: Postdoctoral Research Fellow (Jul '24–'26)<BR/> <font color=red><strong>Research Achievement Award (RAA, '23, '24)</strong></font>
 
 # Organizations/Affiliations
 organizations:

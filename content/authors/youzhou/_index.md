@@ -19,7 +19,7 @@ role: >-
   FYP Alumnus (Fall '17), UROP Alumnus (Fall '16)<BR/>
   Thesis: Mooder Sentiment Analysis Using Deep Sequential Model<BR/>
   Project: #mytweet via Instagram: Exploring User Behavior Across Multiple Online Social Networks<BR/>
-  <font color=red><strong>VIP 10K Awardee ('18)</strong></font>
+  <font color=red><strong>SoC Innovation Prize ('18)</strong></font>
 
 # Organizations/Affiliations
 organizations:

@@ -16,7 +16,8 @@ superuser: false
 role: >-
   FYP Alumnus (Fall '19), UROP Alumnus (Fall '17 and Fall '18)<BR/>
   FYP thesis: Fake News Detection with Graph Representation<BR/>
-  UROP thesis: Drug Side Effect Prediction: User Analysis in Online Health Communities
+  UROP thesis: Drug Side Effect Prediction: User Analysis in Online Health Communities<BR/>
+  <font color=red><strong>SoC Innovation Prize ('19); Outstanding Undergraduate Researcher Prize (OURP, '20)</strong></font>
 
 # Organizations/Affiliations
 organizations:

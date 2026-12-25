@@ -13,7 +13,7 @@ date: '2010-01-01'
 superuser: false
 
 # Role/position
-role: "Research Intern (Summer '10) Project: Firefox DiCE translator (under CSIDM)"
+role: "Research Intern (Summer '10) Project: Firefox DiCE translator (under CSIDM)<BR/> <font color=red><strong>VIP Awardee</strong></font>"
 
 # Organizations/Affiliations
 organizations:

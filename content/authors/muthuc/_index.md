@@ -13,7 +13,7 @@ date: '2019-05-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (May '19). Thesis: Predicting Instructor Intervention in MOOC forums."
+role: "Doctoral Alumnus (May '19). Thesis: Predicting Instructor Intervention in MOOC forums.<BR/> <font color=red><strong>Research Achievement Award (RAA, '16)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

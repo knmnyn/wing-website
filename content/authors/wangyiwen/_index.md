@@ -13,7 +13,7 @@ date: '2025-06-01'
 superuser: false
 
 # Role/position
-role: "Research Intern Alumnus (Jun '25)"
+role: "Undergraduate Research Intern (Jun '25)"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Research Intern
+bio: Undergraduate Research Intern
 
 interests:
   - Symbolic Reasoning

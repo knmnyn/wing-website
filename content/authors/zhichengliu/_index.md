@@ -13,7 +13,7 @@ date: '2005-01-01'
 superuser: false
 
 # Role/position
-role: "Internship Alumnus (Fall '05)<BR/> Project: Map Spidering"
+role: "Research Intern (Fall '05)<BR/> Project: Map Spidering"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: Internship Alumnus (Fall '05). 
+bio: Research Intern (Fall '05).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

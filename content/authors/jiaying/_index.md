@@ -13,7 +13,7 @@ date: '2024-07-01'
 superuser: false
 
 # Role/position
-role: Staff Alumni (Jul '24–'26); Research Fellow (Jul '24–'26)
+role: Postdoctoral Research Fellow (Jul '24–'26)
 
 # Organizations/Affiliations
 organizations:

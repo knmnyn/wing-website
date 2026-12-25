@@ -13,7 +13,7 @@ date: '2015-01-01'
 superuser: false
 
 # Role/position
-role: "Postgraduate Intern ('15; under CSIDM)"
+role: "Visiting Doctoral Student ('15; under CSIDM)"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: Postgraduate Intern ('15). 
+bio: Visiting Doctoral Student ('15).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

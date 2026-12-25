@@ -13,7 +13,7 @@ date: '2026-04-01'
 superuser: false
 
 # Role/position
-role: "SRI Intern (Jul '24).  Multilingual Topics"
+role: "SRI Intern (Jul '24). Multilingual Topics"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.mbzuai.ac.ae/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Summer Research Intern (SRI Programme)
+bio: SRI Intern
 
 interests:
   - Machine Learning
@@ -71,4 +71,4 @@ user_groups:
 #  - Researchers
 ---
 
-Mahardika Krisna Ihsani is a Research Intern in WING Research Group and working for 2 months starting from July 2024. He is currently a master's student of Natural Language Processing in MBZUAI and with main interest in multilinguality. 
+Mahardika Krisna Ihsani joined WING in July 2024 for a two-month Summer Research Internship (SRI) while pursuing a master’s degree in natural language processing at MBZUAI. His research focuses on multilinguality.

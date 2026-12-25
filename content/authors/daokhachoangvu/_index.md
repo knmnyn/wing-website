@@ -12,13 +12,13 @@ date: '2026-08-01'
 superuser: false
 
 # Role/position
-role: Research Intern (Aug '26)
+role: Undergraduate Research Intern (Aug '26)
 
 organizations:
   - name: National University of Singapore, School of Computing
     url: "http://www.comp.nus.edu.sg"
 
-bio: Research Assistant
+bio: Undergraduate Research Intern
 
 interests:
   - Multimodal Learning
@@ -44,4 +44,4 @@ user_groups:
   - Visitors / Interns
 ---
 
-Vu is a third year undergraduate student major in CS at NUS and a Research Assistant at WING under the supervision of Prof. Min-Yen Kan along side PhD student Do Xuan Long. His current work studies improving social norm understanding through skills evolving.
+Vu is a third-year student majoring in computer science at NUS and an undergraduate research intern at WING under the supervision of Prof. Min-Yen Kan alongside PhD student Do Xuan Long. His current work studies improving social norm understanding through skills evolving.

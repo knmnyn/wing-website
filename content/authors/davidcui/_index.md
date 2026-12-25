@@ -13,7 +13,7 @@ date: '2012-01-01'
 superuser: false
 
 # Role/position
-role: "Postgraduate Intern ('12; under NExT Search Centre)"
+role: "Visiting Doctoral Student ('12; under NExT Search Centre)"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: Postgraduate Intern ('12). 
+bio: Visiting Doctoral Student ('12).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

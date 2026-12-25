@@ -13,7 +13,7 @@ date: '2025-10-01'
 superuser: false
 
 # Role/position
-role: CSC Visiting Student Alumnus (Oct '25–Oct '26)
+role: Visiting Doctoral Student (Oct '25–Oct '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'https://en.xjtu.edu.cn/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Visiting student; interests include Online Malicious Content Analysis such as Misinformation Detection and Social Bot Detection. 
+bio: Visiting doctoral student; interests include Online Malicious Content Analysis such as Misinformation Detection and Social Bot Detection.
 
 interests:
   - Misinformation Detection
@@ -72,4 +72,4 @@ user_groups:
 #  - Researchers
 --- 
 
-Herun is a visiting student from Xi'an Jiaotong University, China. He is interested in Online Malicious Content Analysis.
+Herun was a visiting doctoral student from Xi'an Jiaotong University, China. He is interested in Online Malicious Content Analysis.

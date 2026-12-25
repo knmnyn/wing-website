@@ -14,14 +14,14 @@ superuser: false
 
 # Role/position
 
-role: "ISS Intern ('14; under CSIDM)"
+role: "Postgraduate Intern (ISS, '14; under CSIDM)"
 # Organizations/Affiliations
 organizations:
   - name: NUS
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: ISS Intern ('14). 
+bio: Postgraduate Intern (ISS)
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

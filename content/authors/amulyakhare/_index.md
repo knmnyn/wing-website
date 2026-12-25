@@ -13,7 +13,7 @@ date: '2010-01-01'
 superuser: false
 
 # Role/position
-role: "Internship Alumnus (Summer '10) Project: Firefox DiCE translator (under CSIDM)"
+role: "Research Intern (Summer '10) Project: Firefox DiCE translator (under CSIDM)"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: Internship Alumnus (Summer '10). 
+bio: Research Intern (Summer '10).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

@@ -13,7 +13,7 @@ date: '2025-09-01'
 superuser: false
 
 # Role/position
-role: CSC Visiting Student Alumnus (Sep '25–Sep '26)
+role: Visiting Doctoral Student (Sep '25–Sep '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'https://www.ynu.edu.cn'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Visiting student; interests include Multimodal Misinformation, Large Vision-Language Models. 
+bio: Visiting doctoral student; interests include Multimodal Misinformation, Large Vision-Language Models.
 
 interests:
   - Misinformation
@@ -72,4 +72,4 @@ user_groups:
 #  - Researchers
 ---
 
-Fanxiao is a visiting student from Yunnan University, China. He is interested in Misinformation and Trustworthy Artificial Intelligence.
+Fanxiao was a visiting doctoral student from Yunnan University, China. He is interested in Misinformation and Trustworthy Artificial Intelligence.

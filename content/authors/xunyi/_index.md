@@ -13,7 +13,7 @@ date: '2024-06-01'
 superuser: false
 
 # Role/position
-role: "NGNE Intern (Jun '24) Recommendation Systems Project"
+role: "Undergraduate Research Intern (NGNE, Jun '24) Recommendation Systems Project"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: NGNE Intern (Jun '24) 
+bio: Undergraduate Research Intern (NGNE)
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons

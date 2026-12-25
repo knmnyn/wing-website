@@ -13,7 +13,7 @@ date: '2026-10-01'
 superuser: false
 
 # Role/position
-role: Research Fellow (Oct '26)
+role: Postdoctoral Research Fellow (Oct '26)
 
 # Organizations/Affiliations
 organizations:

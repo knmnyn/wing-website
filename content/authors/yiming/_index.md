@@ -13,7 +13,7 @@ date: '2021-08-01'
 superuser: false
 
 # Role/position
-role: NGNE Intern (Aug '21)
+role: Undergraduate Research Intern (NGNE, Aug '21)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: NGNE intern
+bio: Undergraduate Research Intern (NGNE)
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons

@@ -13,7 +13,7 @@ date: '2011-01-01'
 superuser: false
 
 # Role/position
-role: "Internship Alumnus (Fall '11)<BR/> Project: Text Mining Relationship Graphs from Classic Plays"
+role: "Research Intern (Fall '11)<BR/> Project: Text Mining Relationship Graphs from Classic Plays"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: Internship Alumnus (Fall '11). 
+bio: Research Intern (Fall '11).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

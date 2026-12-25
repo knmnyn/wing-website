@@ -13,7 +13,7 @@ date: '2025-10-01'
 superuser: false
 
 # Role/position
-role: CSC Visiting Student Alumnus (Oct '25–Oct '26)
+role: Visiting Doctoral Student (Oct '25–Oct '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'https://www.ustc.edu.cn/'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Visiting student; research interests include recommender systems, large language models. 
+bio: Visiting doctoral student; research interests include recommender systems, large language models.
 
 interests:
   - Recommender Systems
@@ -66,4 +66,4 @@ user_groups:
 #  - Researchers
 --- 
 
-Zhiyu is a visiting student from University of Science and Technology of China. He is interested in Recommender Systems.
+Zhiyu was a visiting doctoral student from University of Science and Technology of China. He is interested in Recommender Systems.

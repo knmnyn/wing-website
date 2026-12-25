@@ -13,7 +13,7 @@ date: '2026-05-01'
 superuser: false
 
 # Role/position
-role: SRI Research Intern Alumnus (May '26–Aug '26)
+role: SRI Intern (May '26–Aug '26)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: "https://hust.edu.vn/en/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Research Intern
+bio: SRI Intern
 
 interests:
 - Optimization

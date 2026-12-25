@@ -13,7 +13,7 @@ date: '2021-01-01'
 superuser: false
 
 # Role/position
-role: Postgraduate Intern ('21)
+role: Visiting Doctoral Student ('21)
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: Postgraduate Intern ('21). 
+bio: Visiting Doctoral Student ('21).
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

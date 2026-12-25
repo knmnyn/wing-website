@@ -13,7 +13,7 @@ date: '2021-08-01'
 superuser: false
 
 # Role/position
-role: "Remote Undergraduate Intern (Aug '21). Project Topic: Robustness in NLP"
+role: "Undergraduate Research Intern (remote, Aug '21). Project Topic: Robustness in NLP"
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
     url: 'http://www.comp.nus.edu.sg'
 
 # Short bio (displayed in user profile at end of posts)
-bio: Remote Undergraduate Intern
+bio: Undergraduate Research Intern (remote)
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons

@@ -13,7 +13,7 @@ date: '2006-07-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Jul. '06). Thesis: Generic Soft Patterns for Question Answering.<BR/> <font color=red><strong>Best Doctoral Thesis</strong></font>"
+role: "Doctoral Alumnus (Jul. '06). Thesis: Generic Soft Patterns for Question Answering.<BR/> <font color=red><strong>Best Doctoral Thesis</strong></font><BR/> <font color=red><strong>Dean's Graduate Award ('03–'04)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

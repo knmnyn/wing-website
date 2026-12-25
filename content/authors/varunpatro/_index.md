@@ -13,7 +13,7 @@ date: '2016-01-01'
 superuser: false
 
 # Role/position
-role: "UROP Alumnus (Spring '16)<BR/> Project: Verb Duration Discovery"
+role: "UROP Alumnus (Spring '16)<BR/> Project: Verb Duration Discovery<BR/> <font color=red><strong>VIP Awardee</strong></font>"
 
 # Organizations/Affiliations
 organizations:

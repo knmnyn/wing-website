@@ -13,7 +13,7 @@ date: '2014-03-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Mar '14). Thesis: Interpreting Time in Text."
+role: "Doctoral Alumnus (Mar '14). Thesis: Interpreting Time in Text.<BR/> <font color=red><strong>Research Achievement Award (RAA, '13)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

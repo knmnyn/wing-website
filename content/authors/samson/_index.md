@@ -13,7 +13,7 @@ date: '2022-05-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (May '22). Thesis: Linguistically-Inclusive Natural Language Processing."
+role: "Doctoral Alumnus (May '22). Thesis: Linguistically-Inclusive Natural Language Processing.<BR/> <font color=red><strong>Research Achievement Award (RAA, '20); Dean's Graduate Research Excellence Award (DGA, '21)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

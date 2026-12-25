@@ -13,7 +13,7 @@ date: '2026-08-01'
 superuser: false
 
 # Role/position
-role: "FYP Student (Aug '26) and UROP Student (Jan '25) Thesis: LitePruner: A Lightweight Realtime Token Pruner before Large Language Models<BR/> <font color=red><strong>VIP 10K Awardee</strong></font>"
+role: "FYP Student (Aug '26) and UROP Student (Jan '25) Thesis: LitePruner: A Lightweight Realtime Token Pruner before Large Language Models<BR/> <font color=red><strong>VIP 10K Awardee ('25)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

@@ -13,7 +13,7 @@ date: '2024-08-01'
 superuser: false
 
 # Role/position
-role: "FYP Alumnus (Aug '24). Thesis: Visualising Large Language Model Activations"
+role: "FYP Alumnus (Aug '24). Thesis: Visualising Large Language Model Activations<BR/> <font color=red><strong>Outstanding Undergraduate Researcher Prize (OURP, '25, Group)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

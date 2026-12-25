@@ -13,7 +13,7 @@ date: '2015-01-01'
 superuser: false
 
 # Role/position
-role: "FYP Alumnus (Fall '15)<BR/> Thesis: Second Language Learning from Parallel News Websites"
+role: "FYP Alumnus (Fall '15)<BR/> Thesis: Second Language Learning from Parallel News Websites<BR/> <font color=red><strong>VIP Awardee</strong></font>"
 
 # Organizations/Affiliations
 organizations:

@@ -14,7 +14,7 @@ superuser: false
 
 # Role/position
 role: | 
-  UROP Student (Aug '23). Thesis: ISQA: Informative Factuality Feedback for Scientific Summarization <BR/> <font color=red><strong>OUR Awardee</strong></font>
+  UROP Student (Aug '23). Thesis: ISQA: Informative Factuality Feedback for Scientific Summarization <BR/> <font color=red><strong>Outstanding Undergraduate Researcher Prize (OURP)</strong></font>
 
 mentors: ["yanxia"]
 

@@ -13,7 +13,7 @@ date: '2019-10-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Oct '19). Thesis: Topic Continuity for Discourse and Dialogue."
+role: "Doctoral Alumnus (Oct '19). Thesis: Topic Continuity for Discourse and Dialogue.<BR/> <font color=red><strong>Research Achievement Award (RAA, '18)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

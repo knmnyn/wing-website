@@ -13,7 +13,7 @@ date: '2025-08-01'
 superuser: false
 
 # Role/position
-role: "ISEP Doctoral Alumnus (Aug '25).  Thesis: Fact-Checking Complex Claims with Large Language Models."
+role: "ISEP Doctoral Alumnus (Aug '25).  Thesis: Fact-Checking Complex Claims with Large Language Models.<BR/> <font color=red><strong>Research Achievement Award (RAA, '23)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

@@ -13,7 +13,7 @@ date: '2014-09-01'
 superuser: false
 
 # Role/position
-role: "Doctoral Alumnus (Sep '14). Thesis: Recommender Algorithms for Mobile Applications."
+role: "Doctoral Alumnus (Sep '14). Thesis: Recommender Algorithms for Mobile Applications.<BR/> <font color=red><strong>Research Achievement Award (RAA, '14)</strong></font>"
 
 # Organizations/Affiliations
 organizations:

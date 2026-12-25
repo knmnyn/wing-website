@@ -13,7 +13,7 @@ date: '2023-07-01'
 superuser: false
 
 # Role/position
-role: Postgraduate Intern (Jul 2023–Jul 2024)
+role: Postgraduate Intern (Jul '23–Jul '24)
 
 # Organizations/Affiliations
 organizations:

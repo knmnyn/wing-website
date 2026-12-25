@@ -13,7 +13,10 @@ date: '2019-01-01'
 superuser: false
 
 # Role/position
-role: "FYP Alumnus (Fall '19), UROP Alumnus (Fall '18)<BR/> Thesis: Fake News Detection with Graph Representation; Projects: Drug Side Effect Prediction: User Analysis in Online Health Communities; Drug Side Effect Prediction"
+role: >-
+  FYP Alumnus (Fall '19), UROP Alumnus (Fall '17 and Fall '18)<BR/>
+  FYP thesis: Fake News Detection with Graph Representation<BR/>
+  UROP thesis: Drug Side Effect Prediction: User Analysis in Online Health Communities
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +24,7 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: FYP Alumnus (Fall '19), UROP Alumnus (Fall '18). 
+bio: Van-Hoang Nguyen studied drug side effect prediction during his UROP and fake news detection during his FYP.
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false

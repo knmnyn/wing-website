@@ -5,7 +5,7 @@ last_name: Zhang
 # First day of the arrival month for sorting.
 date: '2023-02-01'
 superuser: false
-role: Postgraduate Intern (Feb–Jul 2023)
+role: Postgraduate Intern (Feb–Jul '23)
 
 organizations:
   - name: University of Copenhagen

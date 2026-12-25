@@ -13,7 +13,9 @@ date: '2026-01-01'
 superuser: false
 
 # Role/position
-role: Undergraduate Alumnus; UROP Student (Jan '26)
+role: >-
+  UROP Alumnus (Jan '26)<BR/>
+  Thesis: Circuit Safari: A Mechanistic Analysis of Discourse Relations
 
 # Organizations/Affiliations
 organizations:

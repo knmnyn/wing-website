@@ -13,7 +13,7 @@ date: '2024-11-01'
 superuser: false
 
 # Role/position
-role: Sabbatical Visiting Professor (2024)
+role: Sabbatical Visiting Professor ('24)
 
 # Organizations/Affiliations
 organizations:

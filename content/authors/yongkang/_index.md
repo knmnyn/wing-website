@@ -13,7 +13,9 @@ date: '2022-08-01'
 superuser: false
 
 # Role/position
-role: FYP Alumnus (Aug '22)
+role: >-
+  FYP Alumnus (Aug '22)<BR/>
+  Thesis: Exploring Parameter Efficient NLP Methods for Vision Tasks: Adapters and Prompt-like Noise Maps
 
 # Organizations/Affiliations
 organizations:

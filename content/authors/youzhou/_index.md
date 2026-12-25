@@ -1,6 +1,8 @@
 ---
 # Display name
 title: You Zhou
+aliases:
+  - /author/zhou-you/
 
 # Full Name (for SEO) 
 first_name: You
@@ -13,7 +15,11 @@ date: '2016-01-01'
 superuser: false
 
 # Role/position
-role: FYP Alumnus (Fall '16)
+role: >-
+  FYP Alumnus (Fall '17), UROP Alumnus (Fall '16)<BR/>
+  Thesis: Mooder Sentiment Analysis Using Deep Sequential Model<BR/>
+  Project: #mytweet via Instagram: Exploring User Behavior Across Multiple Online Social Networks<BR/>
+  <font color=red><strong>VIP 10K Awardee ('18)</strong></font>
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +27,7 @@ organizations:
     url: https://www.comp.nus.edu.sg
 
 # Short bio (displayed in user profile at end of posts)
-bio: FYP Alumnus (Fall '16). 
+bio: You Zhou completed his FYP on sentiment analysis and won the 2018 SoC Innovation Prize for SentimentCo.
 
 # Highlight the author in author lists? (true/false)
 highlight_name: false
@@ -30,3 +36,5 @@ highlight_name: false
 user_groups:
   - Undergraduate / Intern Alumni
 ---
+
+You Zhou won the individual [2018 SoC Innovation Prize](https://www.comp.nus.edu.sg/entrepreneurship/awards/iawinners/) for SentimentCo.

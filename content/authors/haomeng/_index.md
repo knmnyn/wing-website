@@ -13,7 +13,9 @@ date: '2026-01-01'
 superuser: false
 
 # Role/position
-role: Undergraduate Alumnus; FYP Student (Jan '26)
+role: >-
+  FYP Alumnus (Jan '26)<BR/>
+  Thesis: Standing on Experts’ Shoulders: Expert Research Trajectories for LLM Scientific Ideation
 
 # Organizations/Affiliations
 organizations:

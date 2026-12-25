@@ -40,7 +40,7 @@ social:
 
 highlight_name: false
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Graduate Intern Alumni
 ---
 
 Mike Zhang joined WING in February 2023 as a visiting doctoral student hosted by Min-Yen Kan. During his internship at NUS, he studied how to identify skills that appear rarely in job advertisements. His EACL 2024 paper [NNOSE: Nearest Neighbor Occupational Skill Extraction]({{< relref "/publication/zhang-etal-2024-nnose" >}}) describes how retrieving similar examples helps language models recognize these skills.

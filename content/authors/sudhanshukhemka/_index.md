@@ -31,7 +31,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 ---
 
 Min-Yen Kan supervised both of Sudhanshu Khemka’s projects at WING. During his UROP, Sudhanshu implemented a language model–based information retrieval system on a GPU. For his final year project, he optimized the algorithms he had developed for that system.

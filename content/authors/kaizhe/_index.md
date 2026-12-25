@@ -6,15 +6,15 @@ title: Kai Zhe Choong
 first_name: Kai Zhe
 last_name: Choong
 
-# Date for sorting
-date: '2026-01-01'
+# Graduation month for sorting
+date: '2026-12-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
 role: >-
-  UROP Alumnus (Jan '26)<BR/>
+  UROP Alumnus (Dec '26)<BR/>
   Thesis: Circuit Safari: A Mechanistic Analysis of Discourse Relations
 
 # Organizations/Affiliations

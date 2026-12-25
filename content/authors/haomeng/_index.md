@@ -6,15 +6,15 @@ title: Haomeng Lu
 first_name: Haomeng
 last_name: Lu
 
-# Date for sorting
-date: '2026-01-01'
+# Graduation month for sorting
+date: '2026-12-01'
 
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
 role: >-
-  FYP Alumnus (Jan '26)<BR/>
+  FYP Alumnus (Dec '26)<BR/>
   Thesis: Standing on Experts’ Shoulders: Expert Research Trajectories for LLM Scientific Ideation
 
 # Organizations/Affiliations

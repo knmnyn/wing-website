@@ -13,7 +13,7 @@ date: '2023-07-01'
 superuser: false
 
 # Role/position
-role: Visiting Student (Jul '23)
+role: Postgraduate Intern (Jul 2023–Jul 2024)
 
 # Organizations/Affiliations
 organizations:
@@ -77,6 +77,6 @@ user_groups:
 #  - Researchers
 ---
 
-Currently a third-year PhD student at The Hong Kong Polytechnic University under the supervision of Prof. [Xiao-Ming Wu](https://www4.comp.polyu.edu.hk/~csmxwu/), and a visiting scholar at National University of Singapore under the supervision of Prof. [Min-Yen Kan](https://www.comp.nus.edu.sg/~kanmy/), Qijiong Liu (刘奇煚, Jyonn) obtained his B.Eng. and M.Eng. degrees from the School of Computer Science and Technology at Zhejiang University in 2018 and 2021, respectively.
+Qijiong Liu (刘奇煚, Jyonn) was a postgraduate intern at WING from July 2023 to July 2024 under the supervision of Prof. [Min-Yen Kan](https://www.comp.nus.edu.sg/~kanmy/) while pursuing his PhD at The Hong Kong Polytechnic University with Prof. [Xiao-Ming Wu](https://www4.comp.polyu.edu.hk/~csmxwu/). He obtained his B.Eng. and M.Eng. degrees from the School of Computer Science and Technology at Zhejiang University in 2018 and 2021, respectively.
 
 During his internships at Huawei, he worked on research projects related to recommender system and information retrieval. In 2020 and 2022, he worked as a research intern at Huawei Noah’s Ark Lab (Shenzhen) and Huawei Terminal Business Group (Nanjing), mentored by [Jieming Zhu](https://jiemingzhu.github.io/) and Li Jiang, respectively. Moreover, he completed a one-year internship in San Jose during his senior year as part of the Cisco International Internship Program (CIIP), directed by [Debo Dutta](https://www.linkedin.com/in/dedutta/).

@@ -28,5 +28,5 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Secondary School Alumni
+  - Pre-University Alumni
 ---

@@ -61,8 +61,10 @@ sections:
           - Staff Alumni
           - Doctoral Alumni
           - Masters Alumni
-          - Undergraduate / Intern Alumni
-          - Secondary School Alumni
+          - Undergraduate Alumni
+          - Graduate Intern Alumni
+          - Undergraduate Intern Alumni
+          - Pre-University Alumni
           - Past Collaborators
       sort_by: Params.date
       sort_ascending: false

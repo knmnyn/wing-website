@@ -34,7 +34,7 @@ highlight_name: false
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Undergraduate / Intern Alumni
+  - Undergraduate Alumni
 ---
 
 You Zhou won the individual [2018 SoC Innovation Prize](https://www.comp.nus.edu.sg/entrepreneurship/awards/iawinners/) for SentimentCo.
